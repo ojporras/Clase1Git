@@ -6,3 +6,7 @@ git add adios.txt
 
 Agregar todos los archivos
 git add .
+
+u sin seguimiento
+a archivo añadido
+m archivo modificado
