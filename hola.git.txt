@@ -1,0 +1,8 @@
+Inicializa el seguimiento de la carpeta
+git init 
+
+Agregar archivos para su control
+git add adios.txt
+
+Agregar todos los archivos
+git add .
